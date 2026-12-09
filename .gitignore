@@ -1,0 +1,17 @@
+
+# Arquivos temporários do Excel
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+
+# Backups e arquivos temporários
+*.bak
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
