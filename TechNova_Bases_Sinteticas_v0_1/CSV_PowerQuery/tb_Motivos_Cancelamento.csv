@@ -1,0 +1,8 @@
+﻿ID_Motivo_Cancelamento;Motivo_Cancelamento
+CAN01;Desistência do cliente
+CAN02;Pagamento não aprovado
+CAN03;Pedido duplicado
+CAN04;Divergência comercial
+CAN05;Indisponibilidade de produto
+CAN06;Prazo de entrega incompatível
+CAN07;Erro na criação do pedido

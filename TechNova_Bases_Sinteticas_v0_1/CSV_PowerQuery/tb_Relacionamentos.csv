@@ -1,0 +1,29 @@
+﻿Dimensao;Fato;Chave_Dimensao;Chave_Fato;Cardinalidade;Observacao
+dim_Cliente;fato_Pedidos;ID_Cliente;ID_Cliente;1:*;Cliente filtra pedidos
+dim_Cliente;fato_Vendas;ID_Cliente;ID_Cliente;1:*;Cliente filtra vendas
+dim_Cliente;fato_Devolucoes;ID_Cliente;ID_Cliente;1:*;Cliente filtra devoluções
+dim_Produto;fato_Vendas;ID_SKU;ID_SKU;1:*;Produto filtra vendas
+dim_Produto;fato_Devolucoes;ID_SKU;ID_SKU;1:*;Produto filtra devoluções
+dim_Localidade_Entrega;fato_Pedidos;ID_Localidade;ID_Localidade_Entrega;1:*;Local de entrega no pedido
+dim_Localidade_Entrega;fato_Vendas;ID_Localidade;ID_Localidade_Entrega;1:*;Local de entrega da venda
+dim_Localidade_Entrega;fato_Devolucoes;ID_Localidade;ID_Localidade_Entrega;1:*;Local de entrega da venda devolvida
+dim_Departamento;fato_Despesas;ID_Departamento;ID_Departamento;1:*;Despesas realizadas
+dim_Departamento;fato_Orcamento_Despesas;ID_Departamento;ID_Departamento;1:*;Orçamento mensal
+dim_Categoria_Despesa;fato_Despesas;ID_Categoria_Despesa;ID_Categoria_Despesa;1:*;Categoria de despesa
+dim_Categoria_Despesa;fato_Orcamento_Despesas;ID_Categoria_Despesa;ID_Categoria_Despesa;1:*;Categoria de orçamento
+dim_Data;fato_Vendas;Data;Data_Faturamento;1:*;Relacionamento ativo por faturamento
+dim_Data;fato_Pedidos;Data;Data_Pedido;1:*;Relacionamento alternativo por pedido
+dim_Data;fato_Devolucoes;Data;Data_Conclusao;1:*;Data de conclusão da devolução
+dim_Data;fato_Despesas;Data;Data_Lancamento;1:*;Data do lançamento
+dim_Data;fato_Orcamento_Despesas;Data;Data_Competencia;1:*;Primeiro dia do mês
+dim_Data;fato_Metas_Receita;Data;Data_Competencia;1:*;Primeiro dia do mês
+dim_Segmento;dim_Cliente;ID_Segmento;ID_Segmento;1:*;Segmento filtra a carteira de clientes
+dim_Segmento;fato_Metas_Receita;ID_Segmento;ID_Segmento;1:*;Meta por segmento
+dim_Regiao;dim_Localidade_Entrega;ID_Regiao;ID_Regiao;1:*;Região filtra localidades de entrega
+dim_Regiao;fato_Metas_Receita;ID_Regiao;ID_Regiao;1:*;Meta por região
+dim_Motivo_Cancelamento;fato_Pedidos;ID_Motivo_Cancelamento;ID_Motivo_Cancelamento;1:*;Análise por motivo de cancelamento
+dim_Motivo_Devolucao;fato_Devolucoes;ID_Motivo_Devolucao;ID_Motivo_Devolucao;1:*;Análise por motivo de devolução
+dim_Data;fato_Orcamento_Despesas;Data;Data_Competencia;1:*;"Relacionamento mensal; competência no primeiro dia do mês"
+dim_Data;fato_Metas_Receita;Data;Data_Competencia;1:*;"Relacionamento mensal; competência no primeiro dia do mês"
+dim_Produto;fato_Historico_Custos;ID_SKU;ID_SKU;1:*;Histórico de custo por produto
+dim_Fornecedor;fato_Historico_Custos;ID_Fornecedor;ID_Fornecedor;1:*;Histórico de custo por fornecedor

@@ -1,0 +1,16 @@
+﻿ID_Categoria_Despesa;ID_Departamento;Categoria_Despesa;Comportamento_Custo
+DES001;DEP01;Comissões comerciais;Variável
+DES002;DEP01;Viagens e hospedagem;Semivariável
+DES003;DEP01;Ferramentas comerciais e CRM;Fixa
+DES004;DEP02;Mídia paga e campanhas;Semivariável
+DES005;DEP02;Eventos e feiras;Variável
+DES006;DEP02;Produção de conteúdo;Semivariável
+DES007;DEP03;Frete de saída;Variável
+DES008;DEP03;Armazenagem;Fixa
+DES009;DEP03;Materiais de embalagem;Variável
+DES010;DEP04;Aluguel e condomínio;Fixa
+DES011;DEP04;Serviços profissionais;Fixa
+DES012;DEP04;Utilidades e seguros;Semivariável
+DES013;DEP05;Licenças de software;Fixa
+DES014;DEP05;Infraestrutura em nuvem;Semivariável
+DES015;DEP05;Segurança e manutenção;Semivariável

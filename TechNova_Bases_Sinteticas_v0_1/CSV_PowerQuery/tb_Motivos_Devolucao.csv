@@ -1,0 +1,9 @@
+﻿ID_Motivo_Devolucao;Motivo_Devolucao
+DEV01;Defeito de fabricação
+DEV02;Avaria no transporte
+DEV03;Produto incorreto
+DEV04;Incompatibilidade técnica
+DEV05;Produto incompleto
+DEV06;Arrependimento de compra
+DEV07;Divergência em relação ao pedido
+DEV08;Outros motivos

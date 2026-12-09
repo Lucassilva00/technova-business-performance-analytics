@@ -1,0 +1,4 @@
+﻿ID_Segmento;Nome_Segmento;Canal;Tipo_Pessoa;Caracteristica
+SEG01;Revendedores;B2B;Pessoa jurídica;Compras recorrentes e volume por pedido
+SEG02;Corporativo;B2B;Pessoa jurídica;Compras por projeto, expansão e reposição
+SEG03;Consumidor final;B2C;Pessoa física;Pedidos menores e maior influência promocional

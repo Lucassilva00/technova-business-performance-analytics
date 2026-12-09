@@ -1,0 +1,24 @@
+﻿Medida;Tabela_Base;Expressao_DAX;Definicao
+Pedidos Realizados;fato_Pedidos;DISTINCTCOUNT(fato_Pedidos[ID_Pedido]);Contagem de todos os pedidos, faturados e cancelados.
+Pedidos Faturados;fato_Pedidos;"CALCULATE(DISTINCTCOUNT(fato_Pedidos[ID_Pedido]), fato_Pedidos[Status_Pedido] = ""Faturado"")";Pedidos que geraram faturamento.
+Pedidos Cancelados;fato_Pedidos;"CALCULATE(DISTINCTCOUNT(fato_Pedidos[ID_Pedido]), fato_Pedidos[Status_Pedido] = ""Cancelado"")";Pedidos cancelados antes do faturamento.
+Receita Bruta;fato_Vendas;SUMX(fato_Vendas, fato_Vendas[Quantidade] * fato_Vendas[Preco_Unitario_Tabela]);Valor dos produtos antes dos descontos.
+Descontos;fato_Vendas;SUMX(fato_Vendas, fato_Vendas[Quantidade] * fato_Vendas[Preco_Unitario_Tabela] * fato_Vendas[Desconto_Pct]);Valor de desconto concedido nas vendas faturadas.
+Receita Após Descontos;fato_Vendas;[Receita Bruta] - [Descontos];Receita de produtos faturados após desconto.
+Valor Devolvido;fato_Devolucoes;SUMX(fato_Devolucoes, fato_Devolucoes[Quantidade_Devolvida] * fato_Devolucoes[Preco_Unitario_Liquido]);Valor comercial das devoluções concluídas no período.
+Receita Comercial;fato_Vendas;[Receita Após Descontos] - [Valor Devolvido];Receita após descontos e devoluções concluídas.
+CMV Bruto;fato_Vendas;SUMX(fato_Vendas, fato_Vendas[Quantidade] * fato_Vendas[Custo_Unitario]);Custo dos itens faturados.
+CMV Revertido — Apto;fato_Devolucoes;"SUMX(FILTER(fato_Devolucoes, fato_Devolucoes[Condicao_Produto] = ""Apto para revenda""), fato_Devolucoes[Quantidade_Devolvida] * fato_Devolucoes[Custo_Unitario])";Reversão de custo quando o produto retorna apto à revenda.
+CMV Líquido;fato_Vendas;[CMV Bruto] - [CMV Revertido — Apto];Custo dos itens mantidos pelos clientes mais custo dos itens devolvidos não aptos.
+Lucro Bruto;fato_Vendas;[Receita Comercial] - [CMV Líquido];Resultado antes das despesas operacionais.
+Margem Bruta;fato_Vendas;DIVIDE([Lucro Bruto], [Receita Comercial]);"Margem sobre receita comercial; divisão por zero tratada."
+Despesas Realizadas;fato_Despesas;SUM(fato_Despesas[Valor_Realizado]);Despesas registradas no período.
+Orçamento de Despesas;fato_Orcamento_Despesas;SUM(fato_Orcamento_Despesas[Valor_Orcado]);Orçamento mensal aprovado.
+Variação de Despesas;fato_Despesas;[Despesas Realizadas] - [Orçamento de Despesas];Positivo representa estouro de orçamento.
+Metas de Receita;fato_Metas_Receita;SUM(fato_Metas_Receita[Valor_Meta_Receita]);Soma de metas mensais por segmento e região.
+Atingimento da Meta;fato_Metas_Receita;DIVIDE([Receita Comercial], [Metas de Receita]);Receita comercial dividida pela meta no mesmo contexto.
+Ticket Médio;fato_Vendas;DIVIDE([Receita Comercial], [Pedidos Faturados]);Receita comercial por pedido faturado.
+Clientes Ativos;fato_Vendas;DISTINCTCOUNT(fato_Vendas[ID_Cliente]);Clientes com ao menos uma linha faturada no contexto.
+Pedidos com Devolução;fato_Devolucoes;DISTINCTCOUNT(fato_Devolucoes[ID_Pedido]);Pedidos que tiveram pelo menos uma linha devolvida.
+Taxa de Devolução por Pedido;fato_Devolucoes;DIVIDE([Pedidos com Devolução], [Pedidos Faturados]);Incidência de pedidos com devolução.
+Resultado Operacional;fato_Despesas;[Lucro Bruto] - [Despesas Realizadas];"Resultado gerencial após despesas operacionais; não equivale a lucro líquido."

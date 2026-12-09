@@ -1,0 +1,20 @@
+﻿Validacao;Resultado;Detalhe
+Quantidade de SKUs;OK;"73 SKUs; catálogo aprovado com 73 referências"
+Identificadores de clientes;OK;13067 IDs únicos
+Chaves dos pedidos;OK;39928 pedidos únicos
+Chaves dos itens;OK;105233 itens únicos
+Referência cliente em pedidos;OK;Todos os pedidos apontam para clientes cadastrados
+Referência SKU em itens;OK;Todos os itens apontam para SKUs cadastrados
+Itens de vendas faturados;OK;Fato de vendas contém somente pedidos faturados
+Status e datas de pedidos;OK;"Cancelados sem faturamento; faturados com data de faturamento"
+Pedido após cadastro;OK;Nenhum pedido antecede o cadastro do cliente
+Limite de desconto;OK;"B2B até 10%; B2C até 12%"
+Quantidade devolvida;OK;Devoluções acumuladas não superam a quantidade faturada
+Média dos fatores sazonais;OK;Média de cada combinação ano/segmento/categoria = 1,000000
+Unicidade do orçamento;OK;Chave ano/mês/departamento/categoria sem duplicidade
+Unicidade das metas;OK;Chave ano/mês/segmento/região sem duplicidade
+Custo vigente na data de faturamento;OK;Cada item faturado recebeu custo histórico válido na data de faturamento
+SKU disponível na data do pedido;OK;Nenhum produto aparece antes da sua data de entrada no catálogo
+Preço de referência válido na data do pedido;OK;Preço unitário foi capturado de uma faixa de vigência válida na data do pedido
+Reconciliação de linhas faturadas;OK;Quantidade de linhas em fato_Vendas coincide com itens de pedidos faturados
+Data de devolução posterior ao faturamento;OK;Todas as devoluções concluídas ocorreram após o faturamento original

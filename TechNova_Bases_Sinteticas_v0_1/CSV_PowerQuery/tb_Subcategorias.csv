@@ -1,0 +1,21 @@
+﻿ID_Subcategoria;ID_Categoria;Subcategoria
+SUB001;CAT01;Notebooks
+SUB002;CAT01;Desktops
+SUB003;CAT02;Teclados
+SUB004;CAT02;Mouses
+SUB005;CAT02;Headsets
+SUB006;CAT02;Webcams
+SUB007;CAT02;Caixas de som
+SUB008;CAT03;Memórias RAM
+SUB009;CAT03;SSDs
+SUB010;CAT03;Placas de vídeo
+SUB011;CAT03;Placas-mãe
+SUB012;CAT03;Fontes
+SUB013;CAT03;Adaptadores de rede
+SUB014;CAT04;Full HD
+SUB015;CAT04;QHD
+SUB016;CAT04;4K e Ultrawide
+SUB017;CAT05;Hubs e docking stations
+SUB018;CAT05;Cabos e adaptadores
+SUB019;CAT05;Suportes
+SUB020;CAT05;Carregadores

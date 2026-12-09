@@ -1,0 +1,201 @@
+﻿Camada;Tabela;Granularidade;Campo;Tipo_Dado;Chave;Obrigatorio;Regra_Negocio;Exemplo
+Origem;tb_Segmentos;Um registro por segmento;ID_Segmento;Texto;PK;Sim;Identificador único;SEG01
+Origem;tb_Segmentos;Um registro por segmento;Nome_Segmento;Texto;—;Sim;Revendedores, Corporativo ou Consumidor final;Revendedores
+Origem;tb_Segmentos;Um registro por segmento;Canal;Texto;—;Sim;B2B ou B2C;B2B
+Origem;tb_Segmentos;Um registro por segmento;Tipo_Pessoa;Texto;—;Sim;Pessoa jurídica ou física;Pessoa jurídica
+Origem;tb_Segmentos;Um registro por segmento;Caracteristica;Texto;—;Sim;Comportamento esperado, não regra rígida;Compras recorrentes
+Origem;tb_Clientes;Um registro por cliente;ID_Cliente;Texto;PK;Sim;Identificador único;CLI-01-00001
+Origem;tb_Clientes;Um registro por cliente;Nome_Cliente;Texto;—;Sim;"Nome fictício; sem PII real";Cliente 00001 — Revenda
+Origem;tb_Clientes;Um registro por cliente;ID_Segmento;Texto;FK;Sim;Deve existir em tb_Segmentos;SEG01
+Origem;tb_Clientes;Um registro por cliente;Data_Cadastro;Data;—;Sim;Entre 2022 e 2025;15/04/2024
+Origem;tb_Clientes;Um registro por cliente;ID_Localidade;Texto;FK;Sim;Localidade cadastral;LOC021
+Origem;tb_Clientes;Um registro por cliente;ID_Porte_Empresa;Texto;FK;Condicional;"Obrigatório para B2B; nulo para B2C";POR02
+Origem;tb_Clientes;Um registro por cliente;ID_Setor_Atividade;Texto;FK;Condicional;"Obrigatório para B2B; nulo para B2C";SET06
+Origem;tb_Clientes;Um registro por cliente;ID_Perfil_Comercial;Texto;FK;Condicional;Preenchido para Revendedores;PERF03
+Origem;tb_Clientes;Um registro por cliente;Status_Cadastro;Texto;—;Sim;Ativo, Bloqueado ou Encerrado;Ativo
+Origem;tb_Clientes;Um registro por cliente;Data_Encerramento;Data;—;Condicional;Preenchida quando encerrado;20/08/2025
+Origem;tb_Produtos;Um registro por SKU;ID_SKU;Texto;PK;Sim;Identificador interno único;INF001
+Origem;tb_Produtos;Um registro por SKU;Nome_Produto;Texto;—;Sim;Nome comercial ficticiamente cadastrado;Notebook Lenovo IdeaPad Slim 3
+Origem;tb_Produtos;Um registro por SKU;Modelo_Fabricante;Texto;—;Sim;Modelo de referência real;IdeaPad Slim 3 15IRU8
+Origem;tb_Produtos;Um registro por SKU;ID_Marca;Texto;FK;Sim;Marca cadastrada;MAR001
+Origem;tb_Produtos;Um registro por SKU;ID_Categoria;Texto;FK;Sim;Categoria principal;CAT01
+Origem;tb_Produtos;Um registro por SKU;ID_Subcategoria;Texto;FK;Sim;Subcategoria;SUB001
+Origem;tb_Produtos;Um registro por SKU;ID_Posicionamento;Texto;FK;Sim;Entrada, Intermediário ou Premium;POS02
+Origem;tb_Produtos;Um registro por SKU;Especificacao_Referencia;Texto;—;Sim;Configuração de referência sujeita à validação regional;"Core i5; 16 GB; SSD 512 GB"
+Origem;tb_Produtos;Um registro por SKU;Unidade;Texto;—;Sim;Unidade de comercialização;UN
+Origem;tb_Produtos;Um registro por SKU;Data_Inicio_Venda;Data;—;Sim;Data inicial do catálogo simulado;01/01/2024
+Origem;tb_Produtos;Um registro por SKU;Data_Fim_Venda;Data;—;Não;Fim da comercialização quando aplicável;—
+Origem;tb_Produtos;Um registro por SKU;Status_SKU;Texto;—;Sim;Ativo ou inativo;Ativo
+Origem;tb_Produtos;Um registro por SKU;Validacao_Tecnica;Texto;—;Sim;Status da verificação da variante;A validar
+Origem;tb_Pedidos;Um registro por pedido;ID_Pedido;Texto;PK;Sim;Identificador único do pedido;PED-2024-000001
+Origem;tb_Pedidos;Um registro por pedido;ID_Cliente;Texto;FK;Sim;Cliente responsável;CLI-01-00001
+Origem;tb_Pedidos;Um registro por pedido;Data_Pedido;Data;—;Sim;"Data de criação; não anterior ao cadastro";10/02/2024
+Origem;tb_Pedidos;Um registro por pedido;Data_Faturamento;Data;—;Condicional;"Obrigatória quando faturado; nula se cancelado";12/02/2024
+Origem;tb_Pedidos;Um registro por pedido;Data_Cancelamento;Data;—;Condicional;Obrigatória quando cancelado;—
+Origem;tb_Pedidos;Um registro por pedido;Data_Entrega;Data;—;Condicional;Preenchida para pedidos faturados;18/02/2024
+Origem;tb_Pedidos;Um registro por pedido;ID_Localidade_Entrega;Texto;FK;Sim;"Destino do pedido; pode diferir do cadastro";LOC022
+Origem;tb_Pedidos;Um registro por pedido;Status_Pedido;Texto;—;Sim;Faturado ou Cancelado;Faturado
+Origem;tb_Pedidos;Um registro por pedido;ID_Motivo_Cancelamento;Texto;FK;Condicional;Obrigatório se cancelado;CAN02
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;ID_ItemPedido;Texto;PK;Sim;Identificador único da linha;IT-2024-0000001
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;ID_Pedido;Texto;FK;Sim;Pedido pai;PED-2024-000001
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;ID_SKU;Texto;FK;Sim;Produto vendido ou solicitado;INF001
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;Quantidade;Inteiro;—;Sim;Maior que zero;2
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;Preco_Unitario_Tabela;Moeda BRL;—;Sim;Preço de referência na data do pedido;R$ 3.500,00
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;Desconto_Pct;Percentual;—;Sim;"Percentual proposto; realizado somente se faturado";5%
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;Tipo_Desconto;Texto;—;Sim;Regular, Volume, Negociação ou Campanha;Volume
+Origem;tb_Itens_Pedido;Um registro por SKU em cada pedido, inclusive cancelados;ID_Campanha;Texto;FK;Condicional;Preenchido quando desconto estiver associado a campanha;CAMP05-2024
+Origem;fato_Vendas;Um registro por item faturado;ID_ItemPedido;Texto;PK/FK;Sim;Somente itens de pedidos faturados;IT-2024-0000001
+Origem;fato_Vendas;Um registro por item faturado;ID_Pedido;Texto;FK;Sim;Pedido original;PED-2024-000001
+Origem;fato_Vendas;Um registro por item faturado;ID_Cliente;Texto;FK;Sim;Cliente;CLI-01-00001
+Origem;fato_Vendas;Um registro por item faturado;ID_SKU;Texto;FK;Sim;Produto;INF001
+Origem;fato_Vendas;Um registro por item faturado;ID_Localidade_Entrega;Texto;FK;Sim;Destino;LOC022
+Origem;fato_Vendas;Um registro por item faturado;Data_Pedido;Data;—;Sim;Data de origem do pedido;10/02/2024
+Origem;fato_Vendas;Um registro por item faturado;Data_Faturamento;Data;—;Sim;Data de reconhecimento gerencial da venda;12/02/2024
+Origem;fato_Vendas;Um registro por item faturado;Quantidade;Inteiro;—;Sim;Unidades faturadas;2
+Origem;fato_Vendas;Um registro por item faturado;Preco_Unitario_Tabela;Moeda BRL;—;Sim;Preço unitário capturado na transação;R$ 3.500,00
+Origem;fato_Vendas;Um registro por item faturado;Desconto_Pct;Percentual;—;Sim;Desconto aplicado na venda;5%
+Origem;fato_Vendas;Um registro por item faturado;Tipo_Desconto;Texto;—;Sim;Classificação do desconto;Volume
+Origem;fato_Vendas;Um registro por item faturado;ID_Campanha;Texto;FK;Não;Campanha quando aplicável;CAMP05-2024
+Origem;fato_Vendas;Um registro por item faturado;ID_Custo;Texto;FK;Sim;Custo histórico aplicado;CST-INF001-01
+Origem;fato_Vendas;Um registro por item faturado;Custo_Unitario;Moeda BRL;—;Sim;Snapshot do custo válido na data de faturamento;R$ 2.600,00
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;ID_Linha_Devolucao;Texto;PK;Sim;Identificador único da linha de devolução;LDEV-000001
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;ID_Devolucao;Texto;—;Sim;Identificador do evento de devolução;DEV-2024-00001
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;ID_ItemPedido;Texto;FK;Sim;Item original faturado;IT-2024-0000001
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;Data_Solicitacao;Data;—;Sim;Data em que a devolução foi solicitada;20/02/2024
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;Data_Conclusao;Data;—;Sim;Data em que foi concluída;23/02/2024
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;ID_Motivo_Devolucao;Texto;FK;Sim;Motivo padronizado;DEV01
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;Quantidade_Devolvida;Inteiro;—;Sim;"Positiva; acumulado não supera venda";1
+Origem;tb_Devolucoes;Um registro por linha de item devolvido;Condicao_Produto;Texto;—;Sim;Apto para revenda ou Não apto para revenda;Apto para revenda
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Linha_Devolucao;Texto;PK/FK;Sim;Referência à linha original;LDEV-000001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Devolucao;Texto;—;Sim;Evento de devolução;DEV-2024-00001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_ItemPedido;Texto;FK;Sim;Item faturado original;IT-2024-0000001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Pedido;Texto;FK;Sim;Pedido original;PED-2024-000001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Cliente;Texto;FK;Sim;Cliente;CLI-01-00001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_SKU;Texto;FK;Sim;Produto;INF001
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Localidade_Entrega;Texto;FK;Sim;Região/localidade da venda original;LOC022
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;Data_Conclusao;Data;—;Sim;Data do efeito gerencial da devolução;23/02/2024
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;Quantidade_Devolvida;Inteiro;—;Sim;Quantidade devolvida;1
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;Preco_Unitario_Liquido;Moeda BRL;—;Sim;Preço unitário efetivo após desconto;R$ 3.325,00
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;Custo_Unitario;Moeda BRL;—;Sim;Custo unitário original da venda;R$ 2.600,00
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;Condicao_Produto;Texto;—;Sim;Condição após inspeção;Apto para revenda
+Origem;fato_Devolucoes;Um registro por linha de devolução enriquecida;ID_Motivo_Devolucao;Texto;FK;Sim;Motivo;DEV01
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;ID_Custo;Texto;PK;Sim;Identificador do período de custo;CST-INF001-01
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;ID_SKU;Texto;FK;Sim;Produto;INF001
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;ID_Fornecedor;Texto;FK;Sim;Fornecedor de referência fictício;FOR001
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;Data_Inicio_Vigencia;Data;—;Sim;Início da vigência;01/01/2024
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;Data_Fim_Vigencia;Data;—;Não;"Fim da vigência; vazio para período aberto";30/06/2024
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;Custo_Unitario;Moeda BRL;—;Sim;Custo unitário gerencial sintético;R$ 2.600,00
+Origem;tb_Custos_Produtos;Um custo por SKU/fornecedor/início de vigência;Observacao;Texto;—;Sim;Proveniência do dado;Custo gerencial sintético
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;ID_Preco;Texto;PK;Sim;Identificador do período de preço;PRC-INF001-01
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;ID_SKU;Texto;FK;Sim;Produto;INF001
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;Data_Inicio_Vigencia;Data;—;Sim;Início da vigência;01/01/2024
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;Data_Fim_Vigencia;Data;—;Não;Fim da vigência;30/06/2024
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;Preco_Unitario_Referencia;Moeda BRL;—;Sim;"Preço de tabela sintético; não é cotação real";R$ 3.500,00
+Origem;tb_Precos_Referencia;Um preço de referência por SKU e início de vigência;Fonte_Valor;Texto;—;Sim;Proveniência do valor;Premissa sintética
+Origem;tb_Despesas;Um registro por lançamento de despesa;ID_Despesa;Texto;PK;Sim;Identificador único;EXP-2025-000001
+Origem;tb_Despesas;Um registro por lançamento de despesa;Data_Lancamento;Data;—;Sim;Data do lançamento;10/01/2025
+Origem;tb_Despesas;Um registro por lançamento de despesa;Data_Competencia;Data;—;Sim;Primeiro dia do mês de competência;01/01/2025
+Origem;tb_Despesas;Um registro por lançamento de despesa;ID_Departamento;Texto;FK;Sim;Departamento responsável;DEP03
+Origem;tb_Despesas;Um registro por lançamento de despesa;ID_Categoria_Despesa;Texto;FK;Sim;Categoria da despesa;DES007
+Origem;tb_Despesas;Um registro por lançamento de despesa;Descricao;Texto;—;Sim;Descrição fictícia do lançamento;Frete de saída
+Origem;tb_Despesas;Um registro por lançamento de despesa;Valor_Realizado;Moeda BRL;—;Sim;Valor positivo de despesa;R$ 8.250,00
+Origem;tb_Despesas;Um registro por lançamento de despesa;Origem_Dado;Texto;—;Sim;Indica dado sintético;Realizado sintético
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;Ano;Inteiro;—;Sim;Ano do orçamento;2025
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;Mes_Numero;Inteiro;—;Sim;Mês de 1 a 12;1
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;ID_Departamento;Texto;FK;Sim;Departamento;DEP03
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;ID_Categoria_Despesa;Texto;FK;Sim;Categoria;DES007
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;Valor_Orcado;Moeda BRL;—;Sim;Valor planejado mensal;R$ 125.000,00
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;Crescimento_Planejado;Percentual;—;Sim;Premissa frente à base comparativa;4,5%
+Origem;tb_Orcamento_Despesas;Um registro por mês/departamento/categoria;Observacao;Texto;—;Sim;Origem da premissa;Orçamento sintético
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;Ano;Inteiro;—;Sim;Ano da meta;2025
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;Mes_Numero;Inteiro;—;Sim;Mês de 1 a 12;1
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;ID_Segmento;Texto;FK;Sim;Segmento comercial;SEG01
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;ID_Regiao;Texto;FK;Sim;Região de referência comercial;REG04
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;Valor_Meta_Receita;Moeda BRL;—;Sim;Meta mensal de receita;R$ 1.250.000,00
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;Crescimento_Planejado;Percentual;—;Sim;Premissa de crescimento usada;6,2%
+Origem;tb_Metas_Receita;Um registro por mês/segmento/região;Observacao;Texto;—;Sim;Base da meta;Referência ao realizado sintético de 2024
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;Ano;Inteiro;—;Sim;2024 ou 2025;2025
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;Mes_Numero;Inteiro;—;Sim;Mês de 1 a 12;11
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;ID_Segmento;Texto;FK;Sim;Segmento;SEG03
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;ID_Categoria;Texto;FK;Sim;Categoria;CAT01
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;Fator_Sazonal;Decimal;—;Sim;"Índice relativo; média anual 1 por combinação";1,308
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;Justificativa;Texto;—;Sim;Justificativa qualitativa;Black Friday
+Origem;tb_Premissas_Sazonais;Um registro por ano/mês/segmento/categoria;Versao_Premissa;Texto;—;Sim;Versão determinística;SAZ_2025_V1
+Origem;tb_Localidades;Uma linha por localidade;ID_Localidade;Texto;PK;Sim;Código único;LOC001
+Origem;tb_Localidades;Uma linha por localidade;Municipio;Texto;—;Sim;Município;São Paulo
+Origem;tb_Localidades;Uma linha por localidade;UF;Texto;—;Sim;Sigla estadual;SP
+Origem;tb_Localidades;Uma linha por localidade;ID_Regiao;Texto;FK;Sim;Região brasileira;REG04
+Origem;tb_Localidades;Uma linha por localidade;Pais;Texto;—;Sim;País;Brasil
+Origem;tb_Despesas_Departamentos;Uma linha por departamento;ID_Departamento;Texto;PK;Sim;Código único;DEP01
+Origem;tb_Despesas_Departamentos;Uma linha por departamento;Departamento;Texto;—;Sim;Nome funcional;Comercial
+Origem;tb_Despesas_Departamentos;Uma linha por departamento;Centro_Custo;Texto;—;Sim;Código gerencial;COM
+Origem;tb_Campanhas;Uma linha por campanha/ano;ID_Campanha;Texto;PK;Sim;Código campanha;CAMP05-2025
+Origem;tb_Campanhas;Uma linha por campanha/ano;Nome_Campanha;Texto;—;Sim;Nome;Black Friday
+Origem;tb_Campanhas;Uma linha por campanha/ano;Ano;Inteiro;—;Sim;Ano de referência;2025
+Origem;tb_Campanhas;Uma linha por campanha/ano;Data_Inicio;Data;—;Sim;Início da campanha;01/11/2025
+Origem;tb_Campanhas;Uma linha por campanha/ano;Data_Fim;Data;—;Sim;Fim da campanha;30/11/2025
+Origem;tb_Campanhas;Uma linha por campanha/ano;Publico;Texto;—;Sim;Segmentos-alvo;Todos
+Origem;tb_Campanhas;Uma linha por campanha/ano;Observacao;Texto;—;Sim;Descrição;Campanha sintética
+Origem;tb_Marcas;Uma linha por marca;ID_Marca;Texto;PK;Sim;Identificador da marca;MAR001
+Origem;tb_Marcas;Uma linha por marca;Nome_Marca;Texto;—;Sim;Nome da marca;Lenovo
+Origem;tb_Marcas;Uma linha por marca;Observacao;Texto;—;Sim;"Marca real; dados comerciais sintéticos";Referência
+Origem;tb_Categorias;Uma linha por categoria;ID_Categoria;Texto;PK;Sim;Identificador;CAT01
+Origem;tb_Categorias;Uma linha por categoria;Categoria;Texto;—;Sim;Categoria comercial;Informática
+Origem;tb_Subcategorias;Uma linha por subcategoria;ID_Subcategoria;Texto;PK;Sim;Identificador;SUB001
+Origem;tb_Subcategorias;Uma linha por subcategoria;ID_Categoria;Texto;FK;Sim;Categoria pai;CAT01
+Origem;tb_Subcategorias;Uma linha por subcategoria;Subcategoria;Texto;—;Sim;Nome;Notebooks
+Origem;tb_Posicionamentos;Uma linha por posicionamento;ID_Posicionamento;Texto;PK;Sim;Identificador;POS01
+Origem;tb_Posicionamentos;Uma linha por posicionamento;Posicionamento;Texto;—;Sim;Entrada, intermediário ou premium;Entrada
+Origem;tb_Fornecedores;Uma linha por fornecedor;ID_Fornecedor;Texto;PK;Sim;Identificador;FOR001
+Origem;tb_Fornecedores;Uma linha por fornecedor;Nome_Fornecedor;Texto;—;Sim;Nome fictício;Alfa
+Origem;tb_Fornecedores;Uma linha por fornecedor;Tipo_Fornecedor;Texto;—;Sim;Fornecedor sintético;Fictício
+Origem;tb_Fornecedores;Uma linha por fornecedor;Especialidade;Texto;—;Sim;Escopo de fornecimento;Computadores
+Origem;tb_Produtos_Fornecedores;Uma relação produto/fornecedor/vigência;ID_SKU;Texto;FK;Sim;Produto;INF001
+Origem;tb_Produtos_Fornecedores;Uma relação produto/fornecedor/vigência;ID_Fornecedor;Texto;FK;Sim;Fornecedor;FOR001
+Origem;tb_Produtos_Fornecedores;Uma relação produto/fornecedor/vigência;Papel_Fornecedor;Texto;—;Sim;Principal ou alternativo;Principal
+Origem;tb_Produtos_Fornecedores;Uma relação produto/fornecedor/vigência;Data_Inicio_Vigencia;Data;—;Sim;Início da relação;01/01/2024
+Origem;tb_Produtos_Fornecedores;Uma relação produto/fornecedor/vigência;Data_Fim_Vigencia;Data;—;Não;Fim da relação;—
+Origem;tb_Regioes;Uma linha por região;ID_Regiao;Texto;PK;Sim;Identificador;REG04
+Origem;tb_Regioes;Uma linha por região;Regiao;Texto;—;Sim;Nome da região;Sudeste
+Origem;tb_Regioes;Uma linha por região;Pais;Texto;—;Sim;País;Brasil
+Origem;tb_Setores_Atividade;Uma linha por setor;ID_Setor_Atividade;Texto;PK;Sim;Identificador;SET06
+Origem;tb_Setores_Atividade;Uma linha por setor;Setor_Atividade;Texto;—;Sim;Nome do setor;Tecnologia
+Origem;tb_Portes_Empresa;Uma linha por porte;ID_Porte_Empresa;Texto;PK;Sim;Identificador;POR02
+Origem;tb_Portes_Empresa;Uma linha por porte;Porte_Empresa;Texto;—;Sim;Classificação interna;Médio
+Origem;tb_Perfis_Comerciais;Uma linha por perfil de revendedor;ID_Perfil_Comercial;Texto;PK;Sim;Identificador;PERF03
+Origem;tb_Perfis_Comerciais;Uma linha por perfil de revendedor;Perfil_Comercial;Texto;—;Sim;Tipo de revendedor;Integrador
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;ID_Campanha;Texto;PK;Sim;Identificador de campanha;CAMP05-2025
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Nome_Campanha;Texto;—;Sim;Nome;Black Friday
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Ano;Inteiro;—;Sim;Ano;2025
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Data_Inicio;Data;—;Sim;Data inicial;01/11/2025
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Data_Fim;Data;—;Sim;Data final;30/11/2025
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Publico;Texto;—;Sim;Público-alvo;Todos
+Origem;tb_Sazonalidade_Campanhas;Uma campanha por ano;Observacao;Texto;—;Sim;Nota de premissa;Campanha sintética
+Origem;tb_Motivos_Cancelamento;Uma linha por motivo;ID_Motivo_Cancelamento;Texto;PK;Sim;Identificador;CAN01
+Origem;tb_Motivos_Cancelamento;Uma linha por motivo;Motivo_Cancelamento;Texto;—;Sim;Classificação;Desistência
+Origem;tb_Motivos_Devolucao;Uma linha por motivo;ID_Motivo_Devolucao;Texto;PK;Sim;Identificador;DEV01
+Origem;tb_Motivos_Devolucao;Uma linha por motivo;Motivo_Devolucao;Texto;—;Sim;Classificação;Defeito
+Origem;tb_Departamentos;Uma linha por departamento;ID_Departamento;Texto;PK;Sim;Identificador;DEP01
+Origem;tb_Departamentos;Uma linha por departamento;Departamento;Texto;—;Sim;Nome;Comercial
+Origem;tb_Departamentos;Uma linha por departamento;Centro_Custo;Texto;—;Sim;Código do centro de custo;COM
+Origem;tb_Categorias_Despesas;Uma linha por categoria de despesa;ID_Categoria_Despesa;Texto;PK;Sim;Identificador;DES001
+Origem;tb_Categorias_Despesas;Uma linha por categoria de despesa;ID_Departamento;Texto;FK;Sim;Departamento responsável;DEP01
+Origem;tb_Categorias_Despesas;Uma linha por categoria de despesa;Categoria_Despesa;Texto;—;Sim;Natureza do gasto;Comissões
+Origem;tb_Categorias_Despesas;Uma linha por categoria de despesa;Comportamento_Custo;Texto;—;Sim;Fixa, variável ou semivariável;Variável
+Origem;tb_Calendario;Uma linha por data;Data;Data;PK;Sim;Data diária;01/01/2024
+Origem;tb_Calendario;Uma linha por data;Ano;Inteiro;—;Sim;Ano;2024
+Origem;tb_Calendario;Uma linha por data;Mes_Numero;Inteiro;—;Sim;Mês;1
+Origem;tb_Calendario;Uma linha por data;Mes_Nome;Texto;—;Sim;Nome do mês;Janeiro
+Origem;tb_Calendario;Uma linha por data;Trimestre;Inteiro;—;Sim;Trimestre;1
+Origem;tb_Calendario;Uma linha por data;Ano_Trimestre;Texto;—;Sim;Ano e trimestre;2024-T1
+Origem;tb_Calendario;Uma linha por data;Dia_Semana;Inteiro;—;Sim;Segunda=1;1
+Origem;tb_Calendario;Uma linha por data;Fim_De_Semana;Inteiro;—;Sim;1 para final de semana;0
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;ID_Campanha;Texto;PK;Sim;Identificador da campanha;CAMP05-2025
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Nome_Campanha;Texto;—;Sim;Nome;Black Friday
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Ano;Inteiro;—;Sim;Ano;2025
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Data_Inicio;Data;—;Sim;Data inicial;01/11/2025
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Data_Fim;Data;—;Sim;Data final;30/11/2025
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Publico;Texto;—;Sim;Público-alvo;Todos
+Origem;tb_Eventos_Comerciais;Uma campanha por ano;Observacao;Texto;—;Sim;Premissa sintética;Campanha comercial
+Origem;tb_Orcamento_Despesas;Mês + departamento + categoria;Data_Competencia;Data;—;Sim;Primeiro dia do mês para relacionamento com calendário;01/01/2025
+Origem;tb_Metas_Receita;Mês + segmento + região;Data_Competencia;Data;—;Sim;Primeiro dia do mês para relacionamento com calendário;01/01/2025

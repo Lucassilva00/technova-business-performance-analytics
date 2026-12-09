@@ -1,0 +1,19 @@
+﻿Objeto;Origem;Granularidade;Chave;Finalidade
+dim_Cliente;tb_Clientes + tb_Segmentos + tb_Localidades + cadastros B2B;Uma linha por cliente;ID_Cliente;Fatos comerciais
+dim_Produto;tb_Produtos + marcas + categorias + subcategorias + posicionamento;Uma linha por SKU;ID_SKU;Fatos de venda e devolução
+dim_Data;tb_Calendario;Uma linha por data;Data;Fatos por data
+dim_Localidade_Entrega;tb_Localidades + tb_Regioes;Uma linha por localidade;ID_Localidade;Fatos comerciais
+dim_Departamento;tb_Departamentos;Uma linha por departamento;ID_Departamento;Despesas e orçamento
+dim_Categoria_Despesa;tb_Categorias_Despesas;Uma linha por categoria;ID_Categoria_Despesa;Despesas e orçamento
+dim_Fornecedor;tb_Fornecedores;Uma linha por fornecedor;ID_Fornecedor;Histórico de custos
+fato_Pedidos;tb_Pedidos;Um registro por pedido;ID_Pedido;Contagem de pedidos e cancelamentos
+fato_Vendas;Itens faturados enriquecidos com cliente, produto, preço e custo;Um registro por item faturado;ID_ItemPedido;Receita, desconto, CMV e margem
+fato_Devolucoes;tb_Devolucoes enriquecida com dados do item original;Uma linha por linha devolvida;ID_Linha_Devolucao;Estornos, CMV revertido e perdas
+fato_Despesas;tb_Despesas;Um lançamento de despesa;ID_Despesa;Despesas realizadas
+fato_Orcamento_Despesas;tb_Orcamento_Despesas;Mês + departamento + categoria;Ano/Mês/Departamento/Categoria;Orçado versus realizado
+fato_Metas_Receita;tb_Metas_Receita;Mês + segmento + região;Ano/Mês/Segmento/Região;Meta versus receita
+dim_Segmento;tb_Segmentos;Uma linha por segmento;ID_Segmento;Filtro compartilhado entre carteira e metas
+dim_Regiao;tb_Regioes;Uma linha por região;ID_Regiao;Filtro compartilhado entre localidade e metas
+dim_Motivo_Cancelamento;tb_Motivos_Cancelamento;Uma linha por motivo;ID_Motivo_Cancelamento;Análise dos cancelamentos
+dim_Motivo_Devolucao;tb_Motivos_Devolucao;Uma linha por motivo;ID_Motivo_Devolucao;Análise das devoluções
+fato_Historico_Custos;tb_Custos_Produtos;SKU + fornecedor + início de vigência;ID_Custo;"Auditoria da evolução dos custos; snapshots de custo também ficam em fato_Vendas"

@@ -1,0 +1,361 @@
+﻿Ano;Mes_Numero;ID_Segmento;ID_Categoria;Fator_Sazonal;Justificativa;Versao_Premissa
+2024;1;SEG01;CAT01;0,936539;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG01;CAT01;0,962259;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG01;CAT01;0,955853;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG01;CAT01;0,946393;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG01;CAT01;0,917422;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG01;CAT01;0,869827;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG01;CAT01;0,889239;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG01;CAT01;0,956050;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG01;CAT01;1,064249;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG01;CAT01;1,168309;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG01;CAT01;1,358494;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG01;CAT01;0,975365;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG01;CAT02;0,942031;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG01;CAT02;0,959022;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG01;CAT02;0,943112;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG01;CAT02;0,933585;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG01;CAT02;0,932996;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG01;CAT02;0,875838;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG01;CAT02;0,904712;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG01;CAT02;1,001449;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG01;CAT02;1,060669;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG01;CAT02;1,164379;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG01;CAT02;1,329961;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG01;CAT02;0,952245;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG01;CAT03;0,777531;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG01;CAT03;0,839970;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG01;CAT03;0,952280;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG01;CAT03;0,971718;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG01;CAT03;0,913992;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG01;CAT03;0,893376;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG01;CAT03;0,996654;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG01;CAT03;1,020510;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG01;CAT03;1,113284;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG01;CAT03;1,231091;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG01;CAT03;1,377369;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG01;CAT03;0,912225;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG01;CAT04;0,890559;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG01;CAT04;0,932196;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG01;CAT04;0,972290;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG01;CAT04;0,963423;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG01;CAT04;0,906462;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG01;CAT04;0,833213;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG01;CAT04;0,869741;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG01;CAT04;0,954171;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG01;CAT04;1,092959;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG01;CAT04;1,208616;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG01;CAT04;1,363982;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG01;CAT04;1,012385;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG01;CAT05;0,910797;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG01;CAT05;0,953466;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG01;CAT05;0,947119;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG01;CAT05;0,937746;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG01;CAT05;0,927591;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG01;CAT05;0,870764;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG01;CAT05;0,899470;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG01;CAT05;1,005313;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG01;CAT05;1,054524;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG01;CAT05;1,168765;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG01;CAT05;1,357993;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG01;CAT05;0,966452;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG02;CAT01;0,908088;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG02;CAT01;0,934193;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG02;CAT01;1,026585;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG02;CAT01;1,034798;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG02;CAT01;0,948565;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG02;CAT01;0,910435;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG02;CAT01;0,910435;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG02;CAT01;0,986891;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG02;CAT01;1,055916;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG02;CAT01;1,148993;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG02;CAT01;1,215281;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG02;CAT01;0,919820;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG02;CAT02;0,913045;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG02;CAT02;0,930674;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG02;CAT02;1,012492;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG02;CAT02;1,020381;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG02;CAT02;0,964278;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG02;CAT02;0,916356;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG02;CAT02;0,925902;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG02;CAT02;1,033336;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG02;CAT02;1,051940;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG02;CAT02;1,144666;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG02;CAT02;1,189276;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG02;CAT02;0,897655;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG02;CAT03;0,752888;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG02;CAT03;0,814364;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG02;CAT03;1,021359;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG02;CAT03;1,061046;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG02;CAT03;0,943736;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG02;CAT03;0,933814;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG02;CAT03;1,019025;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG02;CAT03;1,052000;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG02;CAT03;1,103068;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG02;CAT03;1,209095;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG02;CAT03;1,230495;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG02;CAT03;0,859109;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG02;CAT04;0,863585;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG02;CAT04;0,905090;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG02;CAT04;1,044335;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG02;CAT04;1,053516;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG02;CAT04;0,937319;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG02;CAT04;0,872192;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG02;CAT04;0,890554;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG02;CAT04;0,985041;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG02;CAT04;1,084502;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG02;CAT04;1,188744;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG02;CAT04;1,220303;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG02;CAT04;0,954820;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG02;CAT05;0,882948;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG02;CAT05;0,925469;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG02;CAT05;1,016998;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG02;CAT05;1,025134;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG02;CAT05;0,958884;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG02;CAT05;0,911231;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG02;CAT05;0,920723;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG02;CAT05;1,037532;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG02;CAT05;1,046055;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG02;CAT05;1,149208;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG02;CAT05;1,214587;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG02;CAT05;0,911231;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG03;CAT01;1,128461;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG03;CAT01;1,056101;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG03;CAT01;0,927689;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG03;CAT01;0,880426;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG03;CAT01;0,947415;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG03;CAT01;0,899858;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG03;CAT01;0,871832;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG03;CAT01;0,947415;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG03;CAT01;0,947219;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG03;CAT01;1,086666;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG03;CAT01;1,302085;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG03;CAT01;1,004834;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG03;CAT02;1,134772;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG03;CAT02;1,052265;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG03;CAT02;0,915076;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG03;CAT02;0,868276;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG03;CAT02;0,963238;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG03;CAT02;0,905833;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG03;CAT02;0,886763;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG03;CAT02;0,992135;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG03;CAT02;0,943779;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG03;CAT02;1,082718;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG03;CAT02;1,274393;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG03;CAT02;0,980751;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG03;CAT03;0,941625;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG03;CAT03;0,926567;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG03;CAT03;0,928914;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG03;CAT03;0,908575;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG03;CAT03;0,948665;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG03;CAT03;0,928914;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG03;CAT03;0,982106;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG03;CAT03;1,016427;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG03;CAT03;0,995893;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG03;CAT03;1,150875;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG03;CAT03;1,326880;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG03;CAT03;0,944559;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG03;CAT04;1,074880;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG03;CAT04;1,024843;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG03;CAT04;0,945243;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG03;CAT04;0,897790;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG03;CAT04;0,937685;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG03;CAT04;0,863444;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG03;CAT04;0,854163;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG03;CAT04;0,947157;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG03;CAT04;0,974424;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG03;CAT04;1,126064;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG03;CAT04;1,309564;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG03;CAT04;1,044743;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2024;1;SEG03;CAT05;1,097879;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;2;SEG03;CAT05;1,046866;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2024_V1
+2024;3;SEG03;CAT05;0,919577;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;4;SEG03;CAT05;0,872727;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;5;SEG03;CAT05;0,958296;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;6;SEG03;CAT05;0,901186;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;7;SEG03;CAT05;0,882213;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;8;SEG03;CAT05;0,996628;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2024_V1
+2024;9;SEG03;CAT05;0,938937;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;10;SEG03;CAT05;1,087521;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2024_V1
+2024;11;SEG03;CAT05;1,302121;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2024_V1
+2024;12;SEG03;CAT05;0,996047;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2024_V1
+2025;1;SEG01;CAT01;0,936146;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG01;CAT01;0,961854;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG01;CAT01;0,945897;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG01;CAT01;0,945996;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG01;CAT01;0,907866;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG01;CAT01;0,860766;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG01;CAT01;0,888866;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG01;CAT01;0,955649;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG01;CAT01;1,090397;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG01;CAT01;1,197014;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG01;CAT01;1,344344;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG01;CAT01;0,965205;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG01;CAT02;0,941617;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG01;CAT02;0,958600;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG01;CAT02;0,933270;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG01;CAT02;0,933174;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG01;CAT02;0,923260;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG01;CAT02;0,866698;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG01;CAT02;0,904313;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG01;CAT02;1,001008;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG01;CAT02;1,086707;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG01;CAT02;1,192963;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG01;CAT02;1,316082;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG01;CAT02;0,942308;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG01;CAT03;0,777006;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG01;CAT03;0,839402;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG01;CAT03;0,942120;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG01;CAT03;0,971061;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG01;CAT03;0,904241;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG01;CAT03;0,883844;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG01;CAT03;0,995980;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG01;CAT03;1,019820;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG01;CAT03;1,140344;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG01;CAT03;1,261016;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG01;CAT03;1,362674;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG01;CAT03;0,902492;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG01;CAT04;0,890066;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG01;CAT04;0,931679;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG01;CAT04;0,962034;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG01;CAT04;0,962889;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG01;CAT04;0,896900;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG01;CAT04;0,824423;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG01;CAT04;0,869259;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG01;CAT04;0,953642;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG01;CAT04;1,119662;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG01;CAT04;1,238145;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG01;CAT04;1,349594;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG01;CAT04;1,001705;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG01;CAT05;0,910426;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG01;CAT05;0,953078;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG01;CAT05;0,937267;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG01;CAT05;0,937364;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG01;CAT05;0,917942;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG01;CAT05;0,861706;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG01;CAT05;0,899104;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG01;CAT05;1,004904;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG01;CAT05;1,080448;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG01;CAT05;1,197496;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG01;CAT05;1,343866;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG01;CAT05;0,956398;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG02;CAT01;0,907392;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG02;CAT01;0,933476;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG02;CAT01;1,046314;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG02;CAT01;1,054685;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG02;CAT01;0,947838;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG02;CAT01;0,900639;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG02;CAT01;0,900639;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG02;CAT01;0,986134;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG02;CAT01;1,055107;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG02;CAT01;1,171075;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG02;CAT01;1,214350;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG02;CAT01;0,882351;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG02;CAT02;0,912343;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG02;CAT02;0,929960;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG02;CAT02;1,031949;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG02;CAT02;1,039990;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG02;CAT02;0,963537;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG02;CAT02;0,906496;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG02;CAT02;0,915939;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG02;CAT02;1,032542;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG02;CAT02;1,051132;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG02;CAT02;1,166663;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG02;CAT02;1,188363;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG02;CAT02;0,861087;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG02;CAT03;0,752140;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG02;CAT03;0,813555;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG02;CAT03;1,040751;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG02;CAT03;1,081192;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG02;CAT03;0,942798;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG02;CAT03;0,923557;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG02;CAT03;1,007832;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG02;CAT03;1,050955;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG02;CAT03;1,101972;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG02;CAT03;1,232051;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG02;CAT03;1,229272;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG02;CAT03;0,823925;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG02;CAT04;0,862872;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG02;CAT04;0,904343;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG02;CAT04;1,064342;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG02;CAT04;1,073699;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG02;CAT04;0,936546;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG02;CAT04;0,862757;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG02;CAT04;0,880920;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG02;CAT04;0,984228;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG02;CAT04;1,083607;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG02;CAT04;1,211518;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG02;CAT04;1,219296;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG02;CAT04;0,915871;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG02;CAT05;0,882282;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG02;CAT05;0,924770;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG02;CAT05;1,036556;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG02;CAT05;1,044848;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG02;CAT05;0,958161;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG02;CAT05;0,901438;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG02;CAT05;0,910828;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG02;CAT05;1,036750;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG02;CAT05;1,045266;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG02;CAT05;1,171308;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG02;CAT05;1,213671;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG02;CAT05;0,874122;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG03;CAT01;1,115116;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG03;CAT01;1,054153;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG03;CAT01;0,925978;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG03;CAT01;0,870014;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG03;CAT01;0,945667;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG03;CAT01;0,889217;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG03;CAT01;0,861522;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG03;CAT01;0,945667;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG03;CAT01;0,945472;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG03;CAT01;1,095508;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG03;CAT01;1,338674;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG03;CAT01;1,013010;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG03;CAT02;1,121470;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG03;CAT02;1,050434;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG03;CAT02;0,913484;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG03;CAT02;0,858098;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG03;CAT02;0,961563;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG03;CAT02;0,895215;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG03;CAT02;0,876368;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG03;CAT02;0,990409;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG03;CAT02;0,942137;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG03;CAT02;1,091643;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG03;CAT02;1,310342;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG03;CAT02;0,988836;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG03;CAT03;0,930414;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG03;CAT03;0,924783;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG03;CAT03;0,927125;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG03;CAT03;0,897758;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG03;CAT03;0,946839;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG03;CAT03;0,917854;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG03;CAT03;0,970413;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG03;CAT03;1,014470;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG03;CAT03;0,993976;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG03;CAT03;1,160146;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG03;CAT03;1,364055;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG03;CAT03;0,952167;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG03;CAT04;1,061999;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG03;CAT04;1,022789;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG03;CAT04;0,943350;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG03;CAT04;0,887031;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG03;CAT04;0,935807;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG03;CAT04;0,853096;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG03;CAT04;0,843927;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG03;CAT04;0,945259;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG03;CAT04;0,972471;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG03;CAT04;1,135046;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG03;CAT04;1,346148;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG03;CAT04;1,053076;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1
+2025;1;SEG03;CAT05;1,084878;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;2;SEG03;CAT05;1,044919;"Sazonalidade do segmento combinada com o perfil da categoria; volta às aulas";SAZ_2025_V1
+2025;3;SEG03;CAT05;0,917867;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;4;SEG03;CAT05;0,862393;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;5;SEG03;CAT05;0,956514;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;6;SEG03;CAT05;0,890515;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;7;SEG03;CAT05;0,871767;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;8;SEG03;CAT05;0,994775;Sazonalidade do segmento combinada com o perfil da categoria;SAZ_2025_V1
+2025;9;SEG03;CAT05;0,937191;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;10;SEG03;CAT05;1,096354;"Sazonalidade do segmento combinada com o perfil da categoria; preparação de estoque e projetos";SAZ_2025_V1
+2025;11;SEG03;CAT05;1,338691;"Sazonalidade do segmento combinada com o perfil da categoria; Black Friday";SAZ_2025_V1
+2025;12;SEG03;CAT05;1,004137;"Sazonalidade do segmento combinada com o perfil da categoria; Natal e fechamento anual";SAZ_2025_V1

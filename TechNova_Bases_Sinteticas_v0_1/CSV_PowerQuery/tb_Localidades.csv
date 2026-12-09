@@ -1,0 +1,35 @@
+﻿ID_Localidade;Municipio;UF;ID_Regiao;Pais
+LOC001;Manaus;AM;REG01;Brasil
+LOC002;Belém;PA;REG01;Brasil
+LOC003;Porto Velho;RO;REG01;Brasil
+LOC004;Palmas;TO;REG01;Brasil
+LOC005;Rio Branco;AC;REG01;Brasil
+LOC006;Macapá;AP;REG01;Brasil
+LOC007;Boa Vista;RR;REG01;Brasil
+LOC008;Salvador;BA;REG02;Brasil
+LOC009;Recife;PE;REG02;Brasil
+LOC010;Fortaleza;CE;REG02;Brasil
+LOC011;Natal;RN;REG02;Brasil
+LOC012;João Pessoa;PB;REG02;Brasil
+LOC013;Maceió;AL;REG02;Brasil
+LOC014;São Luís;MA;REG02;Brasil
+LOC015;Teresina;PI;REG02;Brasil
+LOC016;Aracaju;SE;REG02;Brasil
+LOC017;Brasília;DF;REG03;Brasil
+LOC018;Goiânia;GO;REG03;Brasil
+LOC019;Campo Grande;MS;REG03;Brasil
+LOC020;Cuiabá;MT;REG03;Brasil
+LOC021;São Paulo;SP;REG04;Brasil
+LOC022;Campinas;SP;REG04;Brasil
+LOC023;Santo André;SP;REG04;Brasil
+LOC024;São Bernardo do Campo;SP;REG04;Brasil
+LOC025;Ribeirão Preto;SP;REG04;Brasil
+LOC026;Rio de Janeiro;RJ;REG04;Brasil
+LOC027;Belo Horizonte;MG;REG04;Brasil
+LOC028;Vitória;ES;REG04;Brasil
+LOC029;Curitiba;PR;REG05;Brasil
+LOC030;Londrina;PR;REG05;Brasil
+LOC031;Florianópolis;SC;REG05;Brasil
+LOC032;Joinville;SC;REG05;Brasil
+LOC033;Porto Alegre;RS;REG05;Brasil
+LOC034;Caxias do Sul;RS;REG05;Brasil
